@@ -1,4 +1,4 @@
-package two_pointers
+package same_direction
 
 // Move Zeros
 // Given an array of integers, move all the 0s to the back of the array while

@@ -1,4 +1,4 @@
-package two_pointers
+package sliding_window
 
 // Flexible Size Sliding Window - Longest
 
@@ -59,4 +59,24 @@ func subarraySumLongest(nums []int, target int) int {
 	}
 
 	return longestLength
+}
+
+// This is the implementation provided by Algo Monster
+func subarraySumLongestImplemementationTwo(nums []int, target int) int {
+
+	sum := 0
+	length := 0
+	left := 0
+
+	for right := range nums {
+		sum += nums[right]
+		for sum > target {
+			sum -= nums[left]
+			left++
+		}
+		length = max(length, right-left+1)
+	}
+
+	return length
+
 }

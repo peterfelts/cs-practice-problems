@@ -1,4 +1,4 @@
-package two_pointers
+package same_direction
 
 import "testing"
 

@@ -1,4 +1,4 @@
-package two_pointers
+package opposite_direction
 
 // Valid Palindrome
 // Determine whether a string is a palindrome, ignoring non-alphanumeric characters and case. Examples:

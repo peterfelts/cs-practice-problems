@@ -1,4 +1,4 @@
-package two_pointers
+package same_direction
 
 // Middle of a Linked List
 // Find the middle node of a linked list.

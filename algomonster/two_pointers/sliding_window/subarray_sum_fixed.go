@@ -1,4 +1,4 @@
-package two_pointers
+package sliding_window
 
 // Sliding Window Introduction
 

@@ -1,4 +1,4 @@
-package two_pointers
+package sliding_window
 
 import "testing"
 
@@ -29,11 +29,23 @@ func TestSubarraySumLongest(t *testing.T) {
 		{"maximum length without exact target sum", []int{2, 2, 2}, 5, 2},
 	}
 
-	for _, tt := range tests {
-		t.Run(tt.name, func(t *testing.T) {
-			result := subarraySumLongest(tt.nums, tt.target)
-			if result != tt.expected {
-				t.Errorf("subarraySumLongest(%v, %d) = %d, want %d", tt.nums, tt.target, result, tt.expected)
+	implementations := []struct {
+		name string
+		fn   func([]int, int) int
+	}{
+		{"subarraySumLongest", subarraySumLongest},
+		{"subarraySumLongestImplemementationTwo", subarraySumLongestImplemementationTwo},
+	}
+
+	for _, implementation := range implementations {
+		t.Run(implementation.name, func(t *testing.T) {
+			for _, tt := range tests {
+				t.Run(tt.name, func(t *testing.T) {
+					result := implementation.fn(tt.nums, tt.target)
+					if result != tt.expected {
+						t.Errorf("%s(%v, %d) = %d, want %d", implementation.name, tt.nums, tt.target, result, tt.expected)
+					}
+				})
 			}
 		})
 	}

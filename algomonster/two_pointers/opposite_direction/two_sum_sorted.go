@@ -1,4 +1,4 @@
-package two_pointers
+package opposite_direction
 
 // Two Sum Sorted
 // Given an array of integers sorted in ascending order, find two numbers that add

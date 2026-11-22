@@ -1,4 +1,4 @@
-package two_pointers
+package same_direction
 
 // Remove N-th Node from End of Linked List
 // Problem

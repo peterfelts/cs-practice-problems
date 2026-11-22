@@ -1,4 +1,4 @@
-package two_pointers
+package same_direction
 
 // Remove Duplicates using Two Pointers
 // Given a sorted list of numbers with length at least 1, remove duplicates
