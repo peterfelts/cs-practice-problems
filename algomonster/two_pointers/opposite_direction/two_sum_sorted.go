@@ -17,7 +17,7 @@ package opposite_direction
 func twoSumSorted(arr []int, target int) []int {
 	// WRITE YOUR BRILLIANT CODE HERE
 
-	// two pointes:
+	// two pointers:
 	// left and right
 	// on each iteration:
 	// if L+R > target, move R to the left

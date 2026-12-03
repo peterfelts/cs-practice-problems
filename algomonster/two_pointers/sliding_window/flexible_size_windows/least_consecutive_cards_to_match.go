@@ -34,7 +34,7 @@ package sliding_window
 // two pointers: left and right
 // iterate right, keeping a count (map) of integers that have been seen.
 // when we get a duplicate, record the distance if it is the smallest,
-// then increment right until the pair is gone.
+// then increment left until the pair is gone.
 
 func leastConsecutiveCardsToMatch(cards []int) int {
 	// WRITE YOUR BRILLIANT CODE HERE
@@ -65,7 +65,7 @@ func leastConsecutiveCardsToMatch(cards []int) int {
 				}
 
 				// increment left and update the
-				// map such that it points the new card
+				// map such that it points to the new card
 				// that was just found
 				if m[cards[left]] < 2 {
 					delete(m, cards[left])

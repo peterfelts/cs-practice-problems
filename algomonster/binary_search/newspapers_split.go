@@ -81,7 +81,7 @@ func newspapersSplit(newspapersReadTimes []int, numCoworkers int) int {
 		// to count how many 'readers' are needed. If we exceed
 		// the count provided, that tells us that mid is too
 		// low, so we'll move right. If we can read all the
-		// newspapers given the amount of readers, we move
+		// newspapers given the number of readers, we move
 		// left (lower mid point)
 		sum := 0
 		for _, readTime := range newspapersReadTimes {

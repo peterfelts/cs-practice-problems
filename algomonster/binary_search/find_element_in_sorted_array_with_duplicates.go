@@ -39,7 +39,7 @@ func findFirstOccurrence(arr []int, target int) int {
 		}
 	}
 
-	// check if the candiate is valid.
+	// check if the candidate is valid.
 	// If every element is smaller than target, no element is true,
 	// and the template returns -1.
 	//

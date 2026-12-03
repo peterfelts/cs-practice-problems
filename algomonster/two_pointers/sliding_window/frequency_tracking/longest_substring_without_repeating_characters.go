@@ -28,7 +28,7 @@ func longestSubstringWithoutRepeatingCharacters(s string) int {
 	// when a duplicate is detected,
 	// move left to the right until
 	// left is pointing to the character
-	// to the right of the first instnace
+	// to the right of the first instance
 	// of the duplicate that we hit
 
 	// frequency map
@@ -75,7 +75,7 @@ func longestSubStringWithoutRepeatingCharactersAlgoMonterImplementation(s string
 	for right := range s {
 
 		// Once we find a duplicate character, remove
-		// charactes from left until that duplicate is gone
+		// characters from left until that duplicate is gone
 		for {
 			if _, ok := m[s[right]]; ok {
 				delete(m, s[left])

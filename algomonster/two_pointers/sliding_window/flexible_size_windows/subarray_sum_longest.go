@@ -44,7 +44,7 @@ func subarraySumLongest(nums []int, target int) int {
 			runningTarget += nums[right]
 			right++
 
-			// if we're above the target, increment right
+			// if we're above the target, increment left
 		} else {
 			runningTarget -= nums[left]
 			left++

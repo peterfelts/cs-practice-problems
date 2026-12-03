@@ -77,7 +77,7 @@ func findAllAnagrams(original string, check string) []int {
 			left++
 		}
 
-		// check for annagram
+		// check for anagram
 		if right-left+1 == len(check) && matchCount == needCount {
 			out = append(out, left)
 		}

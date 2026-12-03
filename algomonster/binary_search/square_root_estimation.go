@@ -25,7 +25,7 @@ func squareRoot(n int) int {
 	for left <= right {
 		mid := left + (right-left)/2
 
-		// if the square of the mid is > than n, look left
+		// if the square of the mid is > n, look left
 		mid_square := mid * mid
 		if mid_square >= n {
 			right = mid - 1
@@ -33,7 +33,7 @@ func squareRoot(n int) int {
 			left = mid + 1
 		}
 
-		// update the detla if it gets smaller
+		// update the delta if it gets smaller
 		delta_tmp := n - mid_square
 		if delta_tmp >= 0 && delta_tmp < delta {
 			delta = delta_tmp

@@ -12,7 +12,7 @@ package sliding_window
 // loop into two passes on the input (one pass with each pointer).
 
 // Fixed Size Sliding Window
-// Given an array (list) nums consisted of only non-negative integers,
+// Given an array (list) nums consisting of only non-negative integers,
 // find the largest sum among all subarrays of length k in nums.
 
 // For example, if the input is nums = [1, 2, 3, 7, 4, 1], k = 3,

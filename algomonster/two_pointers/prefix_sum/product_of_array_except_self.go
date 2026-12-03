@@ -33,12 +33,12 @@ func productOfArrayExceptSelf(nums []int) []int {
 
 	for _, num := range nums {
 
-		// if there are more than one zero, all products are zer
+		// if there is more than one zero, all products are zero
 		if numZeros > 1 {
 			out = append(out, 0)
 
 			// if there is only one zero, the only non-zero value
-			// will be product corresponding to the zero and all
+			// will be the product corresponding to the zero and all
 			// others will be zero
 		} else if numZeros == 1 {
 			if num == 0 {
@@ -55,7 +55,7 @@ func productOfArrayExceptSelf(nums []int) []int {
 	return out
 }
 
-// My implementation, after reading the AlogMoster explanation
+// My implementation, after reading the Algo Monster explanation
 func productOfArrayExceptSelfReferenceImplementation(nums []int) []int {
 	// WRITE YOUR BRILLIANT CODE HERE
 
@@ -63,7 +63,7 @@ func productOfArrayExceptSelfReferenceImplementation(nums []int) []int {
 	// 1) a prefix product array
 	// 2) a suffix product array (the product of all values to the right)
 
-	// The output is simply the poduct of the two at each index
+	// The output is simply the product of the two at each index
 	prefix := []int{}
 	postfix := make([]int, len(nums))
 

@@ -38,11 +38,11 @@ package same_direction
 
 func removeNthFromEnd(head *Node, n int) *Node {
 
-	// use two pointers: left nad right
+	// use two pointers: left and right
 	// have the right move on each iteration,
 	// while left waits until n iterations.
 	// keep track of a previous pointer for left.
-	// when we get to the end, have
+	// when right gets to the end, left points at the node to remove.
 
 	left, right := head, head
 	var prev *Node

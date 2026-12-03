@@ -23,9 +23,9 @@ package binary_search
 func firstNotSmaller(arr []int, target int) int {
 	// WRITE YOUR BRILLIANT CODE HERE
 
-	// binary search where we keep track of the last candiate
+	// binary search where we keep track of the last candidate
 	// we return the candidate when we can't find any more
-	// candiates that satisfy the condition
+	// candidates that satisfy the condition
 
 	candidate := -1
 

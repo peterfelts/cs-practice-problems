@@ -12,7 +12,8 @@ package prefixsum
 // Your function should return 9 because the sum of elements from index 1 to 3
 // is 2 + 3 + 4 = 9.
 
-// NOTE: If a problem hands you an inclusive right index r, translate it to prefix[r + 1] - prefix[i].
+// NOTE: If a problem hands you a left index l and an inclusive right index r,
+// translate it to prefix[r + 1] - prefix[l].
 
 func rangeSumQueryImmutable(nums []int, left int, right int) int {
 	// WRITE YOUR BRILLIANT CODE HERE

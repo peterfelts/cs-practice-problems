@@ -9,7 +9,7 @@ package binary_search
 // creating a "mountain" of numbers.
 // That is, given A[0]<...<A[k-1]<A[k]>A[k+1]>...>A[n-1], we need to find
 // the index k. Note that the peak element is neither the first nor the
-// lastIndex of the array.
+// last element of the array.
 
 // Find the index of the peak element. Assume there is only one peak element.
 

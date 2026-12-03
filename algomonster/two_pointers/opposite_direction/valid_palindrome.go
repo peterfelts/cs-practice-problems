@@ -13,7 +13,7 @@ func isPalindrome(s string) bool {
 	// WRITE YOUR BRILLIANT CODE HERE
 
 	// use two pointers, left and right
-	// love them towards each other, checking
+	// move them towards each other, checking
 	// that the values match on each iteration
 
 	// remove non-alphanumeric characters and change to lowercase

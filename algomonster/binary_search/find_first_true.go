@@ -20,7 +20,7 @@ func findFirstTrue(arr []bool) int {
 		// binary search:
 		mid := left + (right-left)/2
 
-		// if the mid-point is true, we disgard all
+		// if the mid-point is true, we discard all
 		// data to the right
 		if arr[mid] {
 			boundary_index = mid
