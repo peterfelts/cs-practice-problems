@@ -46,7 +46,7 @@ func subarraySumShortest(nums []int, target int) int {
 	return shortest
 }
 
-func subarraySumShortestAlgoMonsterImplementation(nums []int, target int) int {
+func subarraySumShortestReferenceImplementation(nums []int, target int) int {
 	shortest := len(nums) + 1
 	window_sum := 0
 	left := 0

@@ -6,6 +6,16 @@ import (
 )
 
 func TestMoveZeros(t *testing.T) {
+	testMoveZeros(t, moveZeros)
+}
+
+func TestMoveZerosReferenceImplementation(t *testing.T) {
+	testMoveZeros(t, moveZerosReferenceImplementation)
+}
+
+func testMoveZeros(t *testing.T, fn func([]int)) {
+	t.Helper()
+
 	tests := []struct {
 		name     string
 		nums     []int
@@ -27,9 +37,10 @@ func TestMoveZeros(t *testing.T) {
 
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			moveZeros(tt.nums)
-			if !slices.Equal(tt.nums, tt.expected) {
-				t.Errorf("in-place result = %v, want %v", tt.nums, tt.expected)
+			nums := slices.Clone(tt.nums)
+			fn(nums)
+			if !slices.Equal(nums, tt.expected) {
+				t.Errorf("input %v: in-place result = %v, want %v", tt.nums, nums, tt.expected)
 			}
 		})
 	}

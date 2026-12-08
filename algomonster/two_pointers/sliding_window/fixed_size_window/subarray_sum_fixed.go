@@ -23,9 +23,9 @@ func subarraySumFixed(nums []int, k int) int {
 	// WRITE YOUR BRILLIANT CODE HERE
 
 	// two pointers: left and right
-	// as we move right, increment a running count.
-	// as we move left, decrement the count.
-	// keep track of the largest count.
+	// as we move right, increase the running sum.
+	// as we move left, decrease the sum.
+	// keep track of the largest sum.
 
 	left, right := -k, 0
 	largestSum := 0

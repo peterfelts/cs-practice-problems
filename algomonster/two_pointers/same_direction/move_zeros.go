@@ -47,3 +47,16 @@ func moveZeros(nums []int) {
 		fast++
 	}
 }
+
+func moveZerosReferenceImplementation(nums []int) {
+
+	slow := 0
+	for fast := range len(nums) {
+
+		if nums[fast] != 0 {
+			nums[slow], nums[fast] = nums[fast], nums[slow]
+			slow++
+		}
+	}
+
+}

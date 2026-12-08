@@ -4,9 +4,6 @@ import "testing"
 
 func TestGetMinimumWindow(t *testing.T) {
 
-	// TODO: haven't completed this problem yet.
-	t.Skip()
-
 	tests := []struct {
 		name     string
 		original string

@@ -6,8 +6,8 @@ func TestSubarraySumShortest(t *testing.T) {
 	testSubarraySumShortest(t, subarraySumShortest)
 }
 
-func TestSubarraySumShortestAlgoMonsterImplementation(t *testing.T) {
-	testSubarraySumShortest(t, subarraySumShortestAlgoMonsterImplementation)
+func TestSubarraySumShortestReferenceImplementation(t *testing.T) {
+	testSubarraySumShortest(t, subarraySumShortestReferenceImplementation)
 }
 
 func testSubarraySumShortest(t *testing.T, fn func([]int, int) int) {
