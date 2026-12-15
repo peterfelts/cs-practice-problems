@@ -1,4 +1,4 @@
-package sliding_window
+package advanced
 
 import "testing"
 

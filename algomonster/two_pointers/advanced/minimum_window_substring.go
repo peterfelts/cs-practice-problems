@@ -1,4 +1,4 @@
-package sliding_window
+package advanced
 
 // Minimum Window Substring
 // Given two strings, original and check, return the shortest substring of original
@@ -152,7 +152,7 @@ func getMinimumWindowReference(original string, check string) string {
 	// but the algorithm looked more-or-less the same.
 
 	// One difference I saw, and learned something from, was that you can perform
-	// lexicographical string comparisons in Go.
+	// lexicographical string comparisons in Go directly.
 
 	return ""
 }

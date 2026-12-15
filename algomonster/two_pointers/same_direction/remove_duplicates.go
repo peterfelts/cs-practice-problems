@@ -53,3 +53,16 @@ func removeDuplicates(arr []int) int {
 
 	return write
 }
+
+func removeDuplicatesReferenceImplementation(arr []int) int {
+	slow := 0
+
+	for fast := range arr {
+		if arr[slow] != arr[fast] {
+			slow++
+			arr[slow] = arr[fast]
+		}
+	}
+
+	return slow + 1
+}

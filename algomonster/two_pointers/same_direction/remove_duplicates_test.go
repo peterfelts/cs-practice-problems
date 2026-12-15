@@ -7,6 +7,16 @@ import (
 )
 
 func TestRemoveDuplicates(t *testing.T) {
+	testRemoveDuplicates(t, removeDuplicates)
+}
+
+func TestRemoveDuplicatesReferenceImplementation(t *testing.T) {
+	testRemoveDuplicates(t, removeDuplicatesReferenceImplementation)
+}
+
+func testRemoveDuplicates(t *testing.T, fn func([]int) int) {
+	t.Helper()
+
 	tests := []struct {
 		name     string
 		arr      []int
@@ -34,12 +44,13 @@ func TestRemoveDuplicates(t *testing.T) {
 
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			length := removeDuplicates(tt.arr)
+			arr := slices.Clone(tt.arr)
+			length := fn(arr)
 			if length != len(tt.expected) {
-				t.Fatalf("removeDuplicates returned length %d, want %d", length, len(tt.expected))
+				t.Fatalf("returned length %d, want %d", length, len(tt.expected))
 			}
-			if !slices.Equal(tt.arr[:length], tt.expected) {
-				t.Errorf("in-place result = %v, want %v", tt.arr[:length], tt.expected)
+			if !slices.Equal(arr[:length], tt.expected) {
+				t.Errorf("in-place result = %v, want %v", arr[:length], tt.expected)
 			}
 		})
 	}
