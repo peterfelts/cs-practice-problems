@@ -1,7 +1,9 @@
 /*
-	Given an integer array nums, return an array answer such that answer[i] is equal to the product of all the elements of nums except nums[i].
+	Given an integer array nums, return an array answer such that answer[i]
+	is equal to the product of all the elements of nums except nums[i].
 
-	The product of any prefix or suffix of nums is guaranteed to fit in a 32-bit integer.
+	The product of any prefix or suffix of nums is guaranteed to fit in a
+	32-bit integer.
 
 */
 
@@ -12,9 +14,11 @@ package bruno
 // cases
 
 // case 1: no zeros -> return the product / nums[i]
-// case 2: one zero -> product will be the product of all values other than the one zero
+// case 2: one zero -> product will be the product of all values other than
+//                    the one zero
 //            -> all values other than when the value of i is zero -> will be zero
-//            -> the case where the value of i is zero, we return the product ignoring zero
+//            -> the case where the value of i is zero, we return the product
+//               ignoring zero
 // case 3: more than one zero -> product will always be zero
 func productOfArrayUsingDivision(nums []int) []int {
 
